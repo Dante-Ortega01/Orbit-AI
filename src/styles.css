@@ -179,3 +179,16 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
 /* Final mobile composition overrides. */
 @media(max-width:700px){.orbit-hero{grid-template-columns:minmax(0,1fr);gap:10px;text-align:center;padding:58px 22px 35px}.orbit-copy{width:100%;max-width:520px;margin:0 auto;text-align:center}.orbit-copy .orbit-eyebrow{justify-content:center}.orbit-hero h2{font-size:clamp(50px,12.8vw,76px);margin:18px 0}.orbit-hero> .orbit-copy > p{margin-inline:auto}.orbit-hero-actions{justify-content:center}.orbit-proof{justify-content:center}.orbit-product-visual{width:100%;height:360px;margin:8px auto 0}.orbit-window{width:min(100%,480px);height:290px}.orbit-float-top{right:0}.orbit-float-bottom{left:0}}
 @media(max-width:420px){.orbit-hero{padding-inline:16px}.orbit-hero h2{font-size:49px}.orbit-product-visual{height:325px}.orbit-window{height:265px}.orbit-window-content{padding:16px}.orbit-window-content>strong{font-size:19px}.orbit-note-row{font-size:9px}.orbit-note-row>i{width:24px;height:24px}}
+/* Portfolio readability pass: stronger type scale and calmer line lengths. */
+.orbit-logo{font-size:25px}.orbit-demo-nav>div a{font-size:13px}.orbit-nav-btn{font-size:13px;padding:11px 15px}
+.orbit-hero> .orbit-copy > p{font-size:17px;line-height:1.75;max-width:470px;color:#5f5d56}
+.orbit-hero-actions .orbit-main-btn{font-size:14px;min-height:48px;padding-inline:20px}
+.orbit-hero-actions>small{font-size:10px}.orbit-proof{font-size:10px;gap:20px}
+.orbit-window-content>span{font-size:9px}.orbit-window-content>strong{font-size:30px}
+.orbit-note-row{font-size:13px}.orbit-note-row>span small{font-size:10px}
+.orbit-float{font-size:12px}.orbit-float-top small{font-size:10px}.orbit-float-bottom{font-size:11px}.orbit-visual-caption{font-size:10px}
+.orbit-feature-row>div>span{font-size:10px}.orbit-feature-row h3{font-size:23px;line-height:1.35}.orbit-feature-row p{font-size:14px;line-height:1.7}
+.orbit-pricing>.orbit-eyebrow,.orbit-faq>.orbit-eyebrow{font-size:10px}.orbit-pricing>h3,.orbit-faq>h3{font-size:44px}
+.orbit-plan>span{font-size:13px}.orbit-plan>strong{font-size:32px}.orbit-plan>p,.orbit-plan-feature{font-size:14px}.orbit-plan>a{font-size:13px}
+.faq-row{font-size:16px}.faq-row p{font-size:14px;line-height:1.7}.orbit-demo-footer{font-size:10px}
+@media(max-width:700px){.orbit-demo-nav>div a{font-size:11px}.orbit-nav-btn{font-size:11px}.orbit-hero> .orbit-copy > p{font-size:15px}.orbit-proof{font-size:9px}.orbit-note-row{font-size:12px}.orbit-note-row>span small{font-size:9px}.orbit-feature-row h3{font-size:18px}.orbit-feature-row p{font-size:13px}.orbit-plan>p,.orbit-plan-feature{font-size:13px}.faq-row{font-size:14px}.faq-row p{font-size:13px}}
